@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960926758623",
+    "project_id": "sakuin-project",
+    "storage_bucket": "sakuin-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960926758623:android:d40d9bca76f864806c1b6a",
+        "android_client_info": {
+          "package_name": "com.litegral.sakuin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm_I8FY3Q_p_qbA_P4Vn1edOJeChBScSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
